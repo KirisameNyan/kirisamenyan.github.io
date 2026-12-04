@@ -1,7 +1,7 @@
 ---
 title: btrfs文件系统无法写入磁盘解决方案
 published: 2026-11-21
-description: ''
+description: 'btrfs的一次故障排查'
 image: ''
 tags: [Arch Linux]
 category: 'Arch Linux'
