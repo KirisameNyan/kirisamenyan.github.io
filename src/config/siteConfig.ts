@@ -88,11 +88,11 @@ export const siteConfig: SiteConfig = {
 	// 如果启用了OpenGraph图片功能，数组中需要包含png格式的图标
 	favicon: [
 		{
-			src: "/src/assets/images/logo/neko-dark.png",
+			src: "/assets/images/logo/neko-dark.png",
 			sizes: "192x192",
 		},
 		{
-			src: "/src/assets/images/logo/neko-dark.png",
+			src: "/assets/images/logo/neko-dark.png",
 			sizes: "32x32",
 		},
 	],
