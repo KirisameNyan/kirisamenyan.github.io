@@ -32,11 +32,6 @@ slug: hello-world
 技术上没什么特别的：基于 [Astro](https://astro.build/) 构建，主题是 [Firefly](https://github.com/CuteLeaf/Firefly)，
 托管在 GitHub Pages，推一次代码自动部署。
 
-稍微花心思的地方是配置 —— Firefly 的配置项散在二十多个 TypeScript 文件里，
-纯手改容易出错，所以我另写了一个桌面工具 **Firefly Studio** 来做图形化编辑：
-它读 Firefly 的类型定义和注释自动生成表单，改动写成对源码的精确文本替换，
-注释和格式都不会被动，改完还能跑一次类型检查确认没写坏。
-
 想了解细节的话，以后可能会单独写一篇。
 
 ---
