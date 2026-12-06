@@ -1,9 +1,9 @@
 ---
 title: Rust 程序设计语言（下）· 第 13 章～附录
 published: 2026-12-06
-description: 《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为Rust 编程思想（13–18 章）、高级主题（19–21 章）与附录。
-tags: [Rust, 读书笔记, 编程语言]
-category: 学习笔记
+description: 存了一份《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为Rust 编程思想（13–18 章）、高级主题（19–21 章）与附录。
+tags: [Rust]
+category: Rust
 series: Rust 程序设计语言
 seriesOrder: 2
 lang: zh-CN

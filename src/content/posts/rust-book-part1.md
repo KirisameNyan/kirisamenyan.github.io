@@ -1,9 +1,9 @@
 ---
 title: Rust 程序设计语言（上）· 前言～第 12 章
 published: 2026-12-06
-description: 《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为入门指南（1–6 章）与基本 Rust 技能（7–12 章）。
-tags: [Rust, 读书笔记, 编程语言]
-category: 学习笔记
+description: 存了一份《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为入门指南（1–6 章）与基本 Rust 技能（7–12 章）。
+tags: [Rust]
+category: Rust
 series: Rust 程序设计语言
 seriesOrder: 1
 lang: zh-CN
