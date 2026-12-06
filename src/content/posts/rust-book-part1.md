@@ -1,9 +1,9 @@
 ---
 title: Rust 程序设计语言（上）· 前言～第 12 章
 published: 2026-12-06
-description: 存了一份《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为入门指南（1–6 章）与基本 Rust 技能（7–12 章）。
+description: 《Rust 程序设计语言》中文版 · 全书按原书结构分上下两篇，本篇为入门指南（1–6 章）与基本 Rust 技能（7–12 章）。
 tags: [Rust]
-category: Rust
+category: rust
 series: Rust 程序设计语言
 seriesOrder: 1
 lang: zh-CN
@@ -2756,7 +2756,7 @@ Rust 采取了一个不同的策略：内存在拥有它的变量离开作用域
 stack, consisting of its length (5), capacity (5), and a pointer to the first
 value in the second table. The second table contains the representation of the
 string data on the heap, byte by byte." src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-01.svg" class="center"
-style="width: 50%;max-width:100%;max-height:80vh;height:auto" />
+style="width: 50%;max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-1：将值 `"hello"` 绑定给 `s1` 的 `String` 在内存中的表现形式</span>
 
@@ -2766,7 +2766,7 @@ style="width: 50%;max-width:100%;max-height:80vh;height:auto" />
 
 <img alt="Three tables: tables s1 and s2 representing those strings on the
 stack, respectively, and both pointing to the same string data on the heap."
-src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-02.svg" class="center" style="width: 50%;max-width:100%;max-height:80vh;height:auto" />
+src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-02.svg" class="center" style="width: 50%;max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-2：变量 `s2` 的内存表现，它有一份 `s1` 指针、长度和容量的拷贝</span>
 
@@ -2774,7 +2774,7 @@ src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-02.svg" class="center" styl
 
 <img alt="Four tables: two tables representing the stack data for s1 and s2,
 and each points to its own copy of string data on the heap."
-src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-03.svg" class="center" style="width: 50%;max-width:100%;max-height:80vh;height:auto" />
+src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-03.svg" class="center" style="width: 50%;max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-3：另一个 `s2 = s1` 时可能的内存表现，如果 Rust 同时也拷贝了堆上的数据的话</span>
 
@@ -2820,7 +2820,7 @@ error: could not compile `ownership` (bin "ownership") due to 1 previous error
 stack, respectively, and both pointing to the same string data on the heap.
 Table s1 is grayed out be-cause s1 is no longer valid; only s2 can be used to
 access the heap data." src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-04.svg" class="center" style="width:
-50%;max-width:100%;max-height:80vh;height:auto" />
+50%;max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-4：`s1` 无效之后的内存表现</span>
 
@@ -2846,7 +2846,7 @@ the second piece of string data (ahoy) on the heap, with the original string
 data (hello) grayed out because it cannot be accessed anymore."
 src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-05.svg"
 class="center"
-style="width: 50%;max-width:100%;max-height:80vh;height:auto"
+style="width: 50%;max-width:90%;max-height:70vh;height:auto"
 />
 
 <span class="caption">图 4-5: 当初始值被整体替换后的内存表现</span>
@@ -3034,7 +3034,7 @@ fn calculate_length(s: &String) -> usize {
 
 <img alt="Three tables: the table for s contains only a pointer to the table
 for s1. The table for s1 contains the stack data for s1 and points to the
-string data on the heap." src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-06.svg" class="center" style="max-width:100%;max-height:80vh;height:auto" />
+string data on the heap." src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-06.svg" class="center" style="max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-6：`&String s` 指向 `String s1` 示意图</span>
 
@@ -3436,7 +3436,7 @@ fn second_word(s: &String) -> (usize, usize) {
 to the byte at index 0 in a table of the string data &quot;hello world&quot; on
 the heap. The third table rep-resents the stack data of the slice world, which
 has a length value of 5 and points to byte 6 of the heap data table."
-src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-07.svg" class="center" style="width: 50%;max-width:100%;max-height:80vh;height:auto" />
+src="https://kaisery.github.io/trpl-zh-cn/img/trpl04-07.svg" class="center" style="width: 50%;max-width:90%;max-height:70vh;height:auto" />
 
 <span class="caption">图 4-7：引用了部分 `String` 的字符串 slice</span>
 
